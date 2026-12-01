@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:34:25Z",
+  "generated_at": "2026-12-01T18:16:11Z",
   "forecast_days": 7,
   "seed_days_used": 13,
   "methodology": "The same frozen, trained classifier flood_national_priority.json's avg_predicted_risk uses, scored day-by-day for the next 7 real forecast days from Open-Meteo's published forecast (not the 90-day historical average the nowcast uses). 13 prior days of near-real-time rainfall are fetched only to correctly seed the rolling-rain features for day 1 of the forecast, and are not themselves scored or reported. This inherits the weather forecast's own uncertainty, which grows with each day further out \u2014 treat later days as directional, not precise.",
@@ -8,26 +8,6 @@
       "district_id": 5762,
       "district_name": "Barisal",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0016300078952163088,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0016300078952163088,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0016300078952163088,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0016300078952163088,
@@ -42,11 +22,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0006777928677454757,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0006777928677454757,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-29",
+        "date": "2026-12-02",
         "predicted_risk": 0.0016300078952163088,
         "rainfall_mm": 0.0
       },
@@ -57,26 +57,6 @@
       "district_name": "Bhola",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -90,11 +70,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -105,26 +105,6 @@
       "district_name": "Jhalokati",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.002045174564066092,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -138,12 +118,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.002045174564066092,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -152,26 +152,6 @@
       "district_id": 5765,
       "district_name": "Patuakhali",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
@@ -186,9 +166,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0034587086426657388,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0034587086426657388,
+      "risk_in_7_days": 0.0,
       "peak_day": {
         "date": "2026-12-04",
         "predicted_risk": 0.0034587086426657388,
@@ -201,26 +201,6 @@
       "district_name": "Pirojpur",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0023871411878189173,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -234,12 +214,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.0023871411878189173,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -249,45 +249,45 @@
       "district_name": "Bandarban",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0032996961207021874,
-          "rainfall_mm": 0.6
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.005659736569745186,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0023600404490429993,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
-          "predicted_risk": 0.001906439048645065,
+          "predicted_risk": 0.006111075347258322,
           "rainfall_mm": 0.0
         },
         {
           "date": "2026-12-03",
-          "predicted_risk": 0.0,
+          "predicted_risk": 0.0018438981381821511,
           "rainfall_mm": 0.0
         },
         {
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-29",
-        "predicted_risk": 0.005659736569745186,
+        "date": "2026-12-02",
+        "predicted_risk": 0.006111075347258322,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -297,26 +297,6 @@
       "district_name": "Brahamanbaria",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0018044350320469726,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0018044350320469726,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.00197337140336258,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -330,12 +310,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0013230606175131865,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0013230606175131865,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-30",
-        "predicted_risk": 0.00197337140336258,
+        "date": "2026-12-05",
+        "predicted_risk": 0.0013230606175131865,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -345,26 +345,6 @@
       "district_name": "Chandpur",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.003924058500463846,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -378,12 +358,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0017574196646349821,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.004020526334360188,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.004840383506036958,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.002468336932738109,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.002468336932738109,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0017574196646349821,
+      "risk_in_7_days": 0.002468336932738109,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.003924058500463846,
+        "date": "2026-12-06",
+        "predicted_risk": 0.004840383506036958,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -393,28 +393,8 @@
       "district_name": "Chittagong",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.00197337140336258,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.00197337140336258,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
-          "predicted_risk": 0.0,
+          "predicted_risk": 0.00197337140336258,
           "rainfall_mm": 0.0
         },
         {
@@ -426,12 +406,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0006777928677454757,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0006777928677454757,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.00315332476083394,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0006777928677454757,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-30",
-        "predicted_risk": 0.00197337140336258,
+        "date": "2026-12-06",
+        "predicted_risk": 0.00315332476083394,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -441,26 +441,6 @@
       "district_name": "Comilla",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.00207028437724982,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.00207028437724982,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -474,12 +454,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0025,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.00207028437724982,
+        "date": "2026-12-05",
+        "predicted_risk": 0.0025,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -489,37 +489,37 @@
       "district_name": "Cox's Bazar",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0013356363214119826,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0013356363214119826,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.001730368348663285,
           "rainfall_mm": 0.0
         },
         {
           "date": "2026-12-03",
-          "predicted_risk": 0.004208292434811215,
+          "predicted_risk": 0.0022349210314486353,
           "rainfall_mm": 0.0
         },
         {
           "date": "2026-12-04",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.002122400295226296,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
         }
@@ -527,7 +527,7 @@
       "risk_in_7_days": 0.0,
       "peak_day": {
         "date": "2026-12-03",
-        "predicted_risk": 0.004208292434811215,
+        "predicted_risk": 0.0022349210314486353,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -537,28 +537,8 @@
       "district_name": "Feni",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0019314803485517519,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.002020837292790295,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.002020837292790295,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.002020837292790295,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
-          "predicted_risk": 0.00039082939757398614,
+          "predicted_risk": 0.002364200800936566,
           "rainfall_mm": 0.0
         },
         {
@@ -570,12 +550,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.00039082939757398614,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.00039082939757398614,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0007546369626137567,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.00039082939757398614,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-29",
-        "predicted_risk": 0.002020837292790295,
+        "date": "2026-12-02",
+        "predicted_risk": 0.002364200800936566,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -585,28 +585,8 @@
       "district_name": "Khagrachhari",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.002327465348538062,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.002327465348538062,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
-          "predicted_risk": 0.0,
+          "predicted_risk": 0.00197337140336258,
           "rainfall_mm": 0.0
         },
         {
@@ -618,12 +598,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.002327465348538062,
+        "date": "2026-12-02",
+        "predicted_risk": 0.00197337140336258,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -633,26 +633,6 @@
       "district_name": "Lakshmipur",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.002725537714452731,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
@@ -666,12 +646,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.002725537714452731,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0002620611429891934,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -681,26 +681,6 @@
       "district_name": "Noakhali",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.00446382470929994,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0022056869700995767,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -714,12 +694,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0023875596542148668,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.00446382470929994,
+        "date": "2026-12-05",
+        "predicted_risk": 0.0023875596542148668,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -729,45 +729,45 @@
       "district_name": "Rangamati",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.002327465348538062,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.002327465348538062,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.00197337140336258,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.00197337140336258,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
-          "predicted_risk": 0.0015406509509777655,
+          "predicted_risk": 0.0029290752163936853,
           "rainfall_mm": 0.0
         },
         {
           "date": "2026-12-03",
-          "predicted_risk": 0.0,
+          "predicted_risk": 0.001730368348663285,
           "rainfall_mm": 0.0
         },
         {
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.002327465348538062,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0029290752163936853,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -776,26 +776,6 @@
       "district_id": 5778,
       "district_name": "Dhaka",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.006830356008833277,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.006830356008833277,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0039923406960836174,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0039923406960836174,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0039923406960836174,
@@ -810,12 +790,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0017574196646349821,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0017574196646349821,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.006830356008833277,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0039923406960836174,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -824,26 +824,6 @@
       "district_id": 5779,
       "district_name": "Faridpur",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
@@ -858,9 +838,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.024889137369157828,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.024889137369157828,
+      "risk_in_7_days": 0.0,
       "peak_day": {
         "date": "2026-12-04",
         "predicted_risk": 0.024889137369157828,
@@ -873,26 +873,6 @@
       "district_name": "Gazipur",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
@@ -906,11 +886,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0002620611429891934,
         "rainfall_mm": 0.0
       },
@@ -921,26 +921,6 @@
       "district_name": "Gopalganj",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -954,11 +934,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -968,26 +968,6 @@
       "district_id": 5782,
       "district_name": "Jamalpur",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0036993559969558452,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.002670593499110908,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0026951015136249634,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0026951015136249634,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0026951015136249634,
@@ -1002,12 +982,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.004872309344461586,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.009795777258211678,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.004872309344461586,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-12-04",
-        "predicted_risk": 0.004872309344461586,
+        "date": "2026-12-06",
+        "predicted_risk": 0.009795777258211678,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1016,26 +1016,6 @@
       "district_id": 5783,
       "district_name": "Kishoreganj",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0025216910059276273,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0025216910059276273,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0025216910059276273,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0025216910059276273,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0025216910059276273,
@@ -1050,11 +1030,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0006777928677454757,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0006777928677454757,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0025216910059276273,
         "rainfall_mm": 0.0
       },
@@ -1064,26 +1064,6 @@
       "district_id": 5784,
       "district_name": "Madaripur",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.001016724963064917,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.001016724963064917,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.001016724963064917,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.001016724963064917,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.001016724963064917,
@@ -1098,9 +1078,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0032816653982327814,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0032816653982327814,
+      "risk_in_7_days": 0.0,
       "peak_day": {
         "date": "2026-12-04",
         "predicted_risk": 0.0032816653982327814,
@@ -1112,26 +1112,6 @@
       "district_id": 5785,
       "district_name": "Manikganj",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.00300423133059455,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.00300423133059455,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.001815718310459211,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.001815718310459211,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.001815718310459211,
@@ -1146,9 +1126,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.004360669640679531,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.004360669640679531,
+      "risk_in_7_days": 0.0,
       "peak_day": {
         "date": "2026-12-03",
         "predicted_risk": 0.007765822647570309,
@@ -1160,26 +1160,6 @@
       "district_id": 5786,
       "district_name": "Munshiganj",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
@@ -1194,12 +1174,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0034416982667435326,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.005494495209340714,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0019580482654793395,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0020435707447781656,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0020435707447781656,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0034416982667435326,
+      "risk_in_7_days": 0.0020435707447781656,
       "peak_day": {
-        "date": "2026-12-04",
-        "predicted_risk": 0.0034416982667435326,
+        "date": "2026-12-05",
+        "predicted_risk": 0.005494495209340714,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1208,26 +1208,6 @@
       "district_id": 5787,
       "district_name": "Mymensingh",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
@@ -1242,9 +1222,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.00383632762983463,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.00383632762983463,
+      "risk_in_7_days": 0.0,
       "peak_day": {
         "date": "2026-12-04",
         "predicted_risk": 0.00383632762983463,
@@ -1256,26 +1256,6 @@
       "district_id": 5788,
       "district_name": "Narayanganj",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0029167455299808328,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0017574196646349821,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0017574196646349821,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0017574196646349821,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0017574196646349821,
@@ -1290,9 +1270,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0038665465318216117,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.004199952111941353,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0006635051680799789,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0006635051680799789,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0014335215142641947,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0038665465318216117,
+      "risk_in_7_days": 0.0014335215142641947,
       "peak_day": {
         "date": "2026-12-03",
         "predicted_risk": 0.007566838804287741,
@@ -1304,26 +1304,6 @@
       "district_id": 5789,
       "district_name": "Narsingdi",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.006035414864094685,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.001623579963375408,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.001239873868793588,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.001239873868793588,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.001239873868793588,
@@ -1338,12 +1318,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.006035414864094685,
+        "date": "2026-12-03",
+        "predicted_risk": 0.003445560838893165,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1352,26 +1352,6 @@
       "district_id": 5790,
       "district_name": "Netrakona",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0007875316655853376,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.00661205651140978,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0007875316655853376,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0007875316655853376,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0007875316655853376,
@@ -1386,12 +1366,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.003131171376550751,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.003131171376550751,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-29",
-        "predicted_risk": 0.00661205651140978,
+        "date": "2026-12-04",
+        "predicted_risk": 0.003131171376550751,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1400,26 +1400,6 @@
       "district_id": 5791,
       "district_name": "Rajbari",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0033441365954775494,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0033441365954775494,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.004452567909430541,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.004452567909430541,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.004452567909430541,
@@ -1434,12 +1414,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.003462246995075578,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.010681232365298096,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.010681232365298096,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0009784239914391389,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0009784239914391389,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.003462246995075578,
+      "risk_in_7_days": 0.0009784239914391389,
       "peak_day": {
-        "date": "2026-11-30",
-        "predicted_risk": 0.004452567909430541,
+        "date": "2026-12-05",
+        "predicted_risk": 0.010681232365298096,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1448,26 +1448,6 @@
       "district_id": 5792,
       "district_name": "Shariatpur",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
@@ -1482,12 +1462,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.004070620694734802,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.009974059493246907,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.00044159587129044184,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.00044159587129044184,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.00044159587129044184,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.004070620694734802,
+      "risk_in_7_days": 0.00044159587129044184,
       "peak_day": {
-        "date": "2026-12-04",
-        "predicted_risk": 0.004070620694734802,
+        "date": "2026-12-05",
+        "predicted_risk": 0.009974059493246907,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1497,26 +1497,6 @@
       "district_name": "Sherpur",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.001957630456696102,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.001957630456696102,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
@@ -1530,12 +1510,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.001957630456696102,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0002620611429891934,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1545,26 +1545,6 @@
       "district_name": "Tangail",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.00553186456722754,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.006504581207926032,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
@@ -1578,12 +1558,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-29",
-        "predicted_risk": 0.006504581207926032,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0002620611429891934,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1593,26 +1593,6 @@
       "district_name": "Bagerhat",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -1626,11 +1606,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -1641,26 +1641,6 @@
       "district_name": "Chuadanga",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0035858255150438573,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.002045174564066092,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -1674,12 +1654,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.0035858255150438573,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1688,26 +1688,6 @@
       "district_id": 5797,
       "district_name": "Jessore",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
@@ -1722,9 +1702,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0010513078306108492,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0010513078306108492,
+      "risk_in_7_days": 0.0,
       "peak_day": {
         "date": "2026-12-04",
         "predicted_risk": 0.0010513078306108492,
@@ -1737,26 +1737,6 @@
       "district_name": "Jhenaidah",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0022056869700995767,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0022056869700995767,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -1770,12 +1750,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.001730368348663285,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.001730368348663285,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.0022056869700995767,
+        "date": "2026-12-04",
+        "predicted_risk": 0.001730368348663285,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1784,26 +1784,6 @@
       "district_id": 5799,
       "district_name": "Khulna",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
@@ -1818,11 +1798,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -1833,26 +1833,6 @@
       "district_name": "Kushtia",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.006080406379396369,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.006080406379396369,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -1866,12 +1846,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.006080406379396369,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1880,26 +1880,6 @@
       "district_id": 5801,
       "district_name": "Magura",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0011133965734198045,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0011133965734198045,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0011133965734198045,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0011133965734198045,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0011133965734198045,
@@ -1912,6 +1892,26 @@
         },
         {
           "date": "2026-12-04",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
         }
@@ -1929,26 +1929,6 @@
       "district_name": "Meherpur",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.002045174564066092,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0018438981381821511,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -1962,12 +1942,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.002045174564066092,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -1977,26 +1977,6 @@
       "district_name": "Narail",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0047707122785188225,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
@@ -2010,12 +1990,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.0047707122785188225,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0002620611429891934,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2025,26 +2025,6 @@
       "district_name": "Satkhira",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0022498306008256895,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -2058,12 +2038,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.0022498306008256895,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2072,26 +2072,6 @@
       "district_id": 5821,
       "district_name": "Habiganj",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0049599776491230044,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0049599776491230044,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.008652513010381608,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0019924294916524787,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0019924294916524787,
@@ -2106,12 +2086,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-30",
-        "predicted_risk": 0.008652513010381608,
+        "date": "2026-12-03",
+        "predicted_risk": 0.0031058260650722834,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2120,26 +2120,6 @@
       "district_id": 5822,
       "district_name": "Maulvibazar",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.000725418827058998,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.000725418827058998,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.002847819122285294,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.000725418827058998,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.000725418827058998,
@@ -2154,12 +2134,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.000725418827058998,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.000725418827058998,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-30",
-        "predicted_risk": 0.002847819122285294,
+        "date": "2026-12-03",
+        "predicted_risk": 0.0026105447869765857,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2168,26 +2168,6 @@
       "district_id": 5823,
       "district_name": "Sunamganj",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.005158113629116016,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.006906200837751927,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.00473643779173531,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.008272884735596682,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.008272884735596682,
@@ -2202,11 +2182,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.008210343825133769,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0007875316655853376,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.008210343825133769,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "predicted_risk": 0.008272884735596682,
         "rainfall_mm": 0.0
       },
@@ -2216,26 +2216,6 @@
       "district_id": 5824,
       "district_name": "Sylhet",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0017303683486632854,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.003751034898215322,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.004270497150377726,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
@@ -2250,9 +2230,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.009944158990158174,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.009944158990158174,
+      "risk_in_7_days": 0.0,
       "peak_day": {
         "date": "2026-12-04",
         "predicted_risk": 0.009944158990158174,
@@ -2264,26 +2264,6 @@
       "district_id": 5805,
       "district_name": "Bogra",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.010758280110084537,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.00863587981485824,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.003421221187847937,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.003421221187847937,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.003421221187847937,
@@ -2298,12 +2278,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0016908528391846517,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0016908528391846517,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.010758280110084537,
+        "date": "2026-12-02",
+        "predicted_risk": 0.003421221187847937,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2312,26 +2312,6 @@
       "district_id": 5808,
       "district_name": "Joypurhat",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
@@ -2346,11 +2326,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0002620611429891934,
         "rainfall_mm": 0.0
       },
@@ -2361,26 +2361,6 @@
       "district_name": "Naogaon",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.001730368348663285,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.001730368348663285,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.001730368348663285,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.001730368348663285,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.001730368348663285,
           "rainfall_mm": 0.0
@@ -2394,11 +2374,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.001730368348663285,
         "rainfall_mm": 0.0
       },
@@ -2409,26 +2409,6 @@
       "district_name": "Natore",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
@@ -2442,11 +2422,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0002620611429891934,
         "rainfall_mm": 0.0
       },
@@ -2457,26 +2457,6 @@
       "district_name": "Nawabganj",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0003336102456163608,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -2490,12 +2470,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.0003336102456163608,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2504,26 +2504,6 @@
       "district_id": 5815,
       "district_name": "Pabna",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.005985149609773232,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0037794626396736564,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0037794626396736564,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0037794626396736564,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0037794626396736564,
@@ -2538,12 +2518,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.005985149609773232,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0037794626396736564,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2552,26 +2552,6 @@
       "district_id": 5817,
       "district_name": "Rajshahi",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0015851217605023801,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0015851217605023801,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0002620611429891934,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0002620611429891934,
@@ -2586,12 +2566,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0002620611429891934,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.0002620611429891934,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.0015851217605023801,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0002620611429891934,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2600,26 +2600,6 @@
       "district_id": 5819,
       "district_name": "Sirajganj",
       "daily": [
-        {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0028783522316720676,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0051281828324977585,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0028783522316720676,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0028783522316720676,
-          "rainfall_mm": 0.0
-        },
         {
           "date": "2026-12-02",
           "predicted_risk": 0.0028783522316720676,
@@ -2634,9 +2614,29 @@
           "date": "2026-12-04",
           "predicted_risk": 0.027063465071959416,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.001528939960833265,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.001528939960833265,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.001528939960833265,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.001528939960833265,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.027063465071959416,
+      "risk_in_7_days": 0.001528939960833265,
       "peak_day": {
         "date": "2026-12-04",
         "predicted_risk": 0.027063465071959416,
@@ -2649,26 +2649,6 @@
       "district_name": "Dinajpur",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -2682,11 +2662,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -2697,26 +2697,6 @@
       "district_name": "Gaibandha",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.00878992639759834,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.002639032306032676,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.002639032306032676,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.002639032306032676,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.002639032306032676,
           "rainfall_mm": 0.0
@@ -2730,12 +2710,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.002639032306032676,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
-      "risk_in_7_days": 0.002639032306032676,
+      "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.00878992639759834,
+        "date": "2026-12-02",
+        "predicted_risk": 0.002639032306032676,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2745,26 +2745,6 @@
       "district_name": "Kurigram",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.008181679973370127,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -2778,12 +2758,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0022957772582116787,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.008181679973370127,
+        "date": "2026-12-05",
+        "predicted_risk": 0.0022957772582116787,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
@@ -2793,26 +2793,6 @@
       "district_name": "Lalmonirhat",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -2826,11 +2806,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -2841,26 +2841,6 @@
       "district_name": "Nilphamari",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -2874,11 +2854,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -2889,26 +2889,6 @@
       "district_name": "Panchagarh",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -2922,11 +2902,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -2937,26 +2937,6 @@
       "district_name": "Rangpur",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -2970,11 +2950,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -2985,26 +2985,6 @@
       "district_name": "Thakurgaon",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -3018,11 +2998,31 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
@@ -3033,26 +3033,6 @@
       "district_name": "Barguna",
       "daily": [
         {
-          "date": "2026-11-28",
-          "predicted_risk": 0.002020917643834208,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-11-30",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "predicted_risk": 0.0,
-          "rainfall_mm": 0.0
-        },
-        {
           "date": "2026-12-02",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
@@ -3066,12 +3046,32 @@
           "date": "2026-12-04",
           "predicted_risk": 0.0,
           "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_risk": 0.0,
+          "rainfall_mm": 0.0
         }
       ],
       "risk_in_7_days": 0.0,
       "peak_day": {
-        "date": "2026-11-28",
-        "predicted_risk": 0.002020917643834208,
+        "date": "2026-12-02",
+        "predicted_risk": 0.0,
         "rainfall_mm": 0.0
       },
       "projection_trend": "steady"
