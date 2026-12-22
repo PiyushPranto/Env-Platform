@@ -3,35 +3,35 @@
     "heat": {
       "status": "success",
       "reason": null,
-      "checked_at": "2026-12-19T07:10:44Z",
-      "last_updated": "2026-12-19T07:10:44Z"
+      "checked_at": "2026-12-22T08:08:12Z",
+      "last_updated": "2026-12-22T08:08:12Z"
     },
     "flood": {
       "status": "success",
       "reason": null,
-      "checked_at": "2026-12-19T07:10:52Z",
-      "last_updated": "2026-12-19T07:10:52Z"
+      "checked_at": "2026-12-22T08:08:24Z",
+      "last_updated": "2026-12-22T08:08:24Z"
     },
     "deforestation": {
       "status": "skipped",
       "reason": "No model code found: scripts/models/deforestation_export.py does not exist. Add a real export script there (see scripts/models/_template_export.py) with a generate(staging_dir) function that runs the actual deforestation model and writes its real output files into staging_dir. Until that file exists, this model is intentionally skipped rather than faked.",
-      "checked_at": "2026-12-19T07:11:01Z",
+      "checked_at": "2026-12-22T08:08:30Z",
       "last_updated": null
     },
     "flood_projection": {
       "status": "success",
       "reason": null,
-      "checked_at": "2026-12-19T07:11:01Z",
-      "last_updated": "2026-12-19T07:11:01Z"
+      "checked_at": "2026-12-22T08:08:30Z",
+      "last_updated": "2026-12-22T08:08:30Z"
     },
     "air": {
       "status": "success",
       "reason": null,
-      "checked_at": "2026-12-19T07:11:06Z",
-      "last_updated": "2026-12-19T07:11:06Z"
+      "checked_at": "2026-12-22T08:08:35Z",
+      "last_updated": "2026-12-22T08:08:35Z"
     }
   },
-  "last_run_at": "2026-12-19T07:11:06Z",
+  "last_run_at": "2026-12-22T08:08:35Z",
   "last_run_had_updates": true,
   "last_run_had_failures": false
 }
